@@ -1,0 +1,22 @@
+﻿  test_main.cpp
+  test_StackArray.cpp
+C:\Users\vilda\source\repos\Stack\Stack\StackArray.h(35,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'test_StackArray.cpp')
+      C:\Users\vilda\source\repos\Stack\Stack\StackArray.h(35,23):
+      the template instantiation context (the oldest one first) is
+          C:\Users\vilda\source\repos\Stack\Stack\test_StackArray.cpp(257,37):
+          see reference to class template instantiation 'Stack::TStackArray<std::string>' being compiled
+          C:\Users\vilda\source\repos\Stack\Stack\StackArray.h(34,9):
+          while compiling class template member function 'Stack::TStackArray<std::string>::TStackArray(std::initializer_list<_Ty>)'
+          with
+          [
+              _Ty=std::string
+          ]
+              C:\Users\vilda\source\repos\Stack\Stack\test_StackArray.cpp(257,42):
+              see the first reference to 'Stack::TStackArray<std::string>::TStackArray' in 'TStackArray_WorksWithStringType_Test::TestBody'
+  
+C:\Users\vilda\source\repos\Stack\Stack\StackArray.h(36,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'test_StackArray.cpp')
+  
+  Generating Code...
+  Stack.vcxproj -> C:\Users\vilda\source\repos\Stack\x64\Debug\Stack.exe
